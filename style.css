@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%; 
+    height: auto;
+    color:black;
+    background:  linear-gradient(135deg, #062c1f, #0f5c40) fixed;;
+ }
+#box {
+    width: 30%;
+    height: 83vh;
+    margin: 10vh 35%;
+    background:#f4f5f9;
+    border-radius: 20px;
+    box-shadow: 0 0 6px 3px #0f2027;
+}
+#entry {
+    width: 100%;
+    height: 160px;
+    float: left;
+}
+img {
+    width: 100px;
+    height: 100px;         
+    border-radius: 50% 50% 50% 50%;
+    margin-top: 25px;
+    margin-left: 25px;
+    object-fit: cover; 
+    float: left;
+}
+#ism {
+    margin-left: 1vh;
+    margin-top: 8vh;
+    font-weight: bold;
+    font-size: 1.2rem;
+    float: left;
+}
+#kasbi {
+    font-size: 1rem;
+    margin-top: 1vh;
+    margin-left: 1vh;
+    float: left;
+}
+#about {
+    width: 96%;
+    height: 160px;
+    float: left;
+    margin: 0 1% 2% 1%;
+}
+#haqida {
+    width:auto;
+    height: auto;
+    height: 160px;
+    text-align: justify;
+    float: left;
+}
+.mukofotlar {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2px;
+    text-align: center;
+}
+#awardgrid{
+    margin-left: 2vh;
+    margin-bottom: 2%;
+}
+
+#btns {
+    width: 96%;
+    height:20vh;
+    margin: 1vh 2%;
+    background: linear-gradient(135deg, #062c1f, #0f5c40) fixed;;
+    border-radius: 20px;
+    float: left;
+}
+
+#qarorp {
+    font-size: 1.3rem;
+    margin: 5%;
+    margin-top: 1vh;
+    color: white;
+    text-align: center;
+}
+#b1 {
+    width: 47%;
+    height: 7vh;
+    border: none;
+    border-radius: 9999px;
+    border: 1px solid white;
+    background:#0c4a34;
+    margin-left: 1vh;
+    transition: 0.1s;
+    font-size: 1rem;
+    color: white;
+}
+#b2 {
+    width: 47%;
+    height: 7vh;
+    border: 1px solid white;
+    background:#0c4a34; 
+    color: white; 
+    font-weight: 600;
+    border-radius: 9999px;
+    margin-left: 0.5vh;
+    transition: 0.1s;
+    font-size: 1rem;
+}
+#tanlang {
+    margin: 1vh 2vh;
+    color: white;
+}
+
+
+#b1:active,
+#b2:active {
+    transform: scale(97%);
+}
+
+
+#b2.tanlandi {
+    background: white;
+    color: #0D4A33;
+    border: none;
+}
+#b1.tanlandi {
+    background:white;
+    color:#0D4A33;
+    border: none;
+}
